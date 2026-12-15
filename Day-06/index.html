@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="./style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pen</title>
+  </head>
+  <body>
+    <h2>Our Student Registration Form</h2>
+    <form action="#" method="Post">
+      <fieldset>
+        <legend>Student Details</legend>
+        <p>
+          <label for="studentName">Full Name</label>
+          <input
+            type="text"
+            id="studentName"
+            name="name"
+            placeholder="e.g Okechukwu Umezurike"
+            required
+          />
+        </p>
+        <p>
+          <labe for="email">Email:</labe>
+          <input
+            type="email"
+            id="email"
+            placeholder="okechukwuumezurike@gmail.com"
+            required
+          />
+        </p>
+      </fieldset>
+      <p>
+        <label for="password">Set Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="•••••••••"
+          required
+        />
+      </p>
+      <p>
+        <label for="dob">D.O.B</label>
+        <input type="date" id="dob" name="DOB" placeholder="10/11/2000" />
+      </p>
+      <p>Gender:</p>
+      <input type="radio" id="male" value="Male" name="gender" />
+      <label for="male">Male</label>
+      <br />
+      <input type="radio" id="female" name="gender" value="Female" />
+      <label for="female">Female</label>
+      <p>
+        <label for="Course">Choose a Course:</label>
+        <select id="course">
+          <option>Select Course</option>
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="javascript">JavaScript</option>
+        </select>
+      </p>
+      <p>
+        <label for="message">Area of Specialization and Why:</label> <br />
+        <textarea
+          id="message"
+          placeholder="e.g Software Development and reason for your choice."
+          name="specialization"
+        ></textarea>
+      </p>
+      <p>
+        <input type="checkbox" id="agreeTerms" required />
+        <label for="agreeTerms"
+          >By submiting this form, i confirm i have read, understand and agree
+          to OJ Elite Skillz <a href="#">Terms and Policies</a></label
+        >
+      </p>
+      <button type="submit">Register</button>
+      <button type="reset">Reset</button>
+    </form>
+    <script src="./script.js"></script>
+  </body>
+</html>
