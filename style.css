@@ -1,0 +1,35 @@
+body {
+  color: grey;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  border: 2px solid brown;
+}
+.heading {
+  color: green;
+}
+
+h1 {
+  color: purple !important;
+}
+
+#title {
+  color: red;
+}
+
+#title {
+  color: black;
+}
+h1 {
+  color: blue;
+}
+
+/*
+selectors specificity score:
+    inline CSS  = [1.0.0.0]
+
+    #title      = [0.1.0.0]
+
+    .header     = [0.0.1.0]
+    
+    h1          = [0.0.0.1]
+
+*/
