@@ -1,35 +1,110 @@
 body {
-  color: grey;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  border: 2px solid brown;
-}
-.heading {
-  color: green;
+  background-color: #f4f7fb;
+  margin: 0;
 }
 
+nav {
+  margin: 0px;
+  height: 50px;
+  padding: 15px;
+}
+nav ul {
+  display: inline;
+  margin: 0px auto;
+}
+
+nav ul li {
+  list-style-type: none;
+  display: inline;
+  margin: 0px 40px;
+}
 h1 {
-  color: purple !important;
+  color: darkblue;
+}
+#main-title {
+  color: white;
+}
+.main-title {
+  display: flex;
 }
 
-#title {
+header p {
   color: red;
 }
 
-#title {
-  color: black;
+table thead tr {
+  background-color: cornflowerblue;
+  color: white;
 }
-h1 {
-  color: blue;
+table thead tr {
+  padding: 20px;
+  margin: 30px;
+}
+nav {
+  width: 100%;
+  height: 30px;
+}
+header {
+  display: flex;
+  align-items: center;
+  background-color: skyblue;
+  margin: 0px auto;
+  padding: 150px 50px;
+}
+header section {
+  width: 500px;
+  margin: 100px;
+  margin: 0px auto;
+}
+nav ul {
+  display: flex;
+  width: 200px;
+  margin: 0px;
+}
+nav ul li {
+  list-style: none;
+  padding: 10px 30px;
+}
+li:hover {
+  background-color: skyblue;
+}
+.divider-group {
+  width: 200px;
+  margin: 100px auto;
+  display: flex;
+}
+.section-divider {
+  width: 30px;
+  height: 15px;
+  margin: 10px;
+  background-color: skyblue;
 }
 
-/*
-selectors specificity score:
-    inline CSS  = [1.0.0.0]
+.overview {
+  width: 600px;
+  margin: 20px 100px;
+}
 
-    #title      = [0.1.0.0]
+button {
+  width: 250px;
+  height: 35px;
+  background-color: white;
+  border: white;
+  margin: 10px;
+  border-radius: 7px;
+}
 
-    .header     = [0.0.1.0]
-    
-    h1          = [0.0.0.1]
+.overview {
+  display: flex;
+}
+.overview p {
+  width: 550px;
+}
+.overview img {
+  width: 500px;
+}
 
-*/
+.overview button {
+  background-color: lightgray;
+  box-shadow: 2px 2px 3px grey;
+}
